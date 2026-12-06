@@ -1,0 +1,13 @@
+{
+  "name": "vanhoc12-ytdlp-audio-api",
+  "version": "1.0.0",
+  "description": "Backend API tách âm thanh MP3 từ link YouTube, TikTok, SoundCloud bằng yt-dlp + ffmpeg",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
